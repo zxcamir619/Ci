@@ -81,8 +81,8 @@ jobs:
 
       - name: Commit and Push Helm Changes
         run: |
-          git config user.name "devpipeline"
-          git config user.email "devpipeline@gmail.com"
+          git config user.name "amirlinux"
+          git config user.email "zxcamir619@gmail.com"
 
           git add helm/shopping-chart/values.yaml
 
